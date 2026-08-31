@@ -13,7 +13,7 @@ spec:
     path: .
   destination:
     server: https://kubernetes.default.svc
-    namespace: s11kyin
+    namespace: development
   syncPolicy:
     automated:
       prune: true
