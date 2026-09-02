@@ -6,7 +6,7 @@ metadata:
   finalizers:
     - resources-finalizer.argocd.argoproj.io
 spec:
-  project: s11kyin.wft
+  project: testing-env
   source:
     repoURL: https://github.com/s11kyin/s11kyin.wft-ArgoCD.git
     targetRevision: main
